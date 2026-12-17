@@ -1,0 +1,345 @@
+{
+  "generated_at": "2026-12-18T00:49:18+05:30",
+  "symbols": {
+    "NIFTY": {
+      "date": "2026-12-17",
+      "spot": 25660.25,
+      "atm_strike": 25700.0,
+      "expiry": "2026-12-22",
+      "atm_iv": 12.27,
+      "ce_iv": 12.2,
+      "pe_iv": 12.34,
+      "skew_5pct": 1.17,
+      "term_structure": {
+        "2026-12-22": 12.27,
+        "2026-12-29": 12.47,
+        "2027-01-05": 13.04
+      },
+      "pcr": 0.685,
+      "max_ce_oi_strike": 27000.0,
+      "max_pe_oi_strike": 25500.0,
+      "max_pain": 25700.0,
+      "total_ce_oi": 203478015.0,
+      "total_pe_oi": 139286160.0,
+      "basis": null,
+      "source": "bhavcopy",
+      "iv_rank_local": {
+        "n": 43,
+        "rank": 6.976744186046512,
+        "pct": 9.30232558139535
+      },
+      "atm_iv_prev": 13.52,
+      "atm_iv_prev_date": "2026-12-16"
+    },
+    "BANKNIFTY": {
+      "date": "2026-12-17",
+      "spot": 63579.75,
+      "atm_strike": 63800.0,
+      "expiry": "2026-12-29",
+      "atm_iv": 15.87,
+      "ce_iv": 15.66,
+      "pe_iv": 16.07,
+      "skew_5pct": 1.77,
+      "term_structure": {
+        "2026-12-29": 15.87,
+        "2027-01-25": 16.45,
+        "2027-02-23": 17.32
+      },
+      "pcr": 0.796,
+      "max_ce_oi_strike": 66000.0,
+      "max_pe_oi_strike": 60000.0,
+      "max_pain": 64000.0,
+      "total_ce_oi": 18666390.0,
+      "total_pe_oi": 14862300.0,
+      "basis": {
+        "close": 219.25,
+        "expiry": "2026-12-29"
+      },
+      "source": "bhavcopy",
+      "iv_rank_local": {
+        "n": 43,
+        "rank": 39.53488372093023,
+        "pct": 41.86046511627907
+      },
+      "atm_iv_prev": 17.14,
+      "atm_iv_prev_date": "2026-12-16"
+    },
+    "FINNIFTY": {
+      "date": "2026-12-17",
+      "spot": 28552.8,
+      "atm_strike": 28650.0,
+      "expiry": "2026-12-29",
+      "atm_iv": 17.6,
+      "ce_iv": 18.09,
+      "pe_iv": 17.11,
+      "skew_5pct": 0.63,
+      "term_structure": {
+        "2026-12-29": 17.6,
+        "2027-01-25": 17.58,
+        "2027-02-23": 17.59
+      },
+      "pcr": 0.542,
+      "max_ce_oi_strike": 29500.0,
+      "max_pe_oi_strike": 29100.0,
+      "max_pain": 28900.0,
+      "total_ce_oi": 674940.0,
+      "total_pe_oi": 365640.0,
+      "basis": {
+        "close": 91.8,
+        "expiry": "2026-12-29"
+      },
+      "source": "bhavcopy",
+      "iv_rank_local": {
+        "n": 43,
+        "rank": 46.51162790697674,
+        "pct": 48.837209302325576
+      },
+      "atm_iv_prev": 18.65,
+      "atm_iv_prev_date": "2026-12-16"
+    },
+    "MIDCPNIFTY": {
+      "date": "2026-12-17",
+      "spot": 14487.85,
+      "atm_strike": 14550.0,
+      "expiry": "2026-12-29",
+      "atm_iv": 15.97,
+      "ce_iv": 15.54,
+      "pe_iv": 16.41,
+      "skew_5pct": 0.96,
+      "term_structure": {
+        "2026-12-29": 15.97,
+        "2027-01-25": 17.56,
+        "2027-02-23": 17.56
+      },
+      "pcr": 0.706,
+      "max_ce_oi_strike": 15000.0,
+      "max_pe_oi_strike": 14000.0,
+      "max_pain": 14500.0,
+      "total_ce_oi": 7024080.0,
+      "total_pe_oi": 4962360.0,
+      "basis": {
+        "close": 71.2,
+        "expiry": "2026-12-29"
+      },
+      "source": "bhavcopy",
+      "iv_rank_local": {
+        "n": 43,
+        "rank": 2.3255813953488373,
+        "pct": 4.651162790697675
+      },
+      "atm_iv_prev": 16.98,
+      "atm_iv_prev_date": "2026-12-16"
+    },
+    "HDFCBANK": {
+      "date": "2026-12-17",
+      "spot": 877.49,
+      "atm_strike": 880.0,
+      "expiry": "2026-12-29",
+      "atm_iv": 18.1,
+      "ce_iv": 17.58,
+      "pe_iv": 18.63,
+      "skew_5pct": 2.38,
+      "term_structure": {
+        "2026-12-29": 18.1,
+        "2027-01-25": 23.7,
+        "2027-02-23": 22.53
+      },
+      "pcr": 0.646,
+      "max_ce_oi_strike": 900.0,
+      "max_pe_oi_strike": 800.0,
+      "max_pain": 850.0,
+      "total_ce_oi": 86139300.0,
+      "total_pe_oi": 55654300.0,
+      "basis": {
+        "close": -1.29,
+        "expiry": "2026-12-29"
+      },
+      "source": "bhavcopy",
+      "iv_rank_local": {
+        "n": 43,
+        "rank": 4.651162790697675,
+        "pct": 6.976744186046512
+      },
+      "atm_iv_prev": 19.17,
+      "atm_iv_prev_date": "2026-12-16"
+    },
+    "RELIANCE": {
+      "date": "2026-12-17",
+      "spot": 1243.98,
+      "atm_strike": 1240.0,
+      "expiry": "2026-12-29",
+      "atm_iv": 20.02,
+      "ce_iv": 19.46,
+      "pe_iv": 20.57,
+      "skew_5pct": -0.98,
+      "term_structure": {
+        "2026-12-29": 20.02,
+        "2027-01-25": 23.54,
+        "2027-02-23": 23.58
+      },
+      "pcr": 0.403,
+      "max_ce_oi_strike": 1350.0,
+      "max_pe_oi_strike": 1400.0,
+      "max_pain": 1300.0,
+      "total_ce_oi": 139648000.0,
+      "total_pe_oi": 56272500.0,
+      "basis": {
+        "close": 0.82,
+        "expiry": "2026-12-29"
+      },
+      "source": "bhavcopy",
+      "iv_rank_local": {
+        "n": 43,
+        "rank": 2.3255813953488373,
+        "pct": 6.976744186046512
+      },
+      "atm_iv_prev": 21.1,
+      "atm_iv_prev_date": "2026-12-16"
+    }
+  },
+  "participant": {
+    "latest_date": "2026-12-17",
+    "ref_date": "2026-12-10",
+    "rows": {
+      "Client": {
+        "idx_fut_long": 178968,
+        "idx_fut_short": 73483,
+        "idx_fut_net": 105485,
+        "idx_fut_net_prev": 79314,
+        "long_ratio": 70.8921731345885,
+        "idx_opt_pcr": 0.79
+      },
+      "DII": {
+        "idx_fut_long": 44934,
+        "idx_fut_short": 28938,
+        "idx_fut_net": 15996,
+        "idx_fut_net_prev": 18361,
+        "long_ratio": 60.82683560753737,
+        "idx_opt_pcr": 3.867
+      },
+      "FII": {
+        "idx_fut_long": 44412,
+        "idx_fut_short": 142605,
+        "idx_fut_net": -98193,
+        "idx_fut_net_prev": -84703,
+        "long_ratio": 23.747573749979946,
+        "idx_opt_pcr": 0.959
+      },
+      "Pro": {
+        "idx_fut_long": 26095,
+        "idx_fut_short": 49383,
+        "idx_fut_net": -23288,
+        "idx_fut_net_prev": -12972,
+        "long_ratio": 34.572988155489014,
+        "idx_opt_pcr": 0.85
+      }
+    }
+  },
+  "cash": {
+    "2026-12-17": {
+      "FII/FPI": {
+        "buy": 14220.8,
+        "sell": 12748.14,
+        "net": 1472.66
+      },
+      "DII": {
+        "buy": 15790.01,
+        "sell": 14439.52,
+        "net": 1350.49
+      }
+    },
+    "2026-12-16": {
+      "FII/FPI": {
+        "buy": 15165.96,
+        "sell": 13181.55,
+        "net": 1984.41
+      },
+      "DII": {
+        "buy": 16890.94,
+        "sell": 17317.3,
+        "net": -426.36
+      }
+    },
+    "2026-12-15": {
+      "FII/FPI": {
+        "buy": 16772.64,
+        "sell": 15704.44,
+        "net": 1068.2
+      },
+      "DII": {
+        "buy": 11557.6,
+        "sell": 14033.55,
+        "net": -2475.95
+      }
+    }
+  },
+  "vix": {
+    "last": 14.579999923706055,
+    "rank_1y": 56.74603174603175,
+    "pct_1y": 57.14285714285714,
+    "min_1y": 9.149999618530273,
+    "max_1y": 27.889999389648438,
+    "n": 252,
+    "prev_last": 14.25,
+    "rank_1y_prev": 53.57142857142857
+  },
+  "nifty_realvol": {
+    "rv10": 9.378240313404811,
+    "rv21": 15.883229184215503,
+    "rv21_prev": 15.561491103548237
+  },
+  "changes": {
+    "headline": "FII adding shorts slightly; VIX rank +3; NIFTY walls moved; PCR +0.09; BANKNIFTY walls moved; PCR +0.05",
+    "lines": [
+      "FII index futures net -98,193 (-2,440 d/d, -13,490 w/w) - adding shorts / hedging more",
+      "Cash market: FII net +1,472.7 cr (prev +1,984.4 cr); DII net +1,350.5 cr",
+      "India VIX 14.58 (+0.33), 1y rank 57 (+3 pts)",
+      "NIFTY (2026-12-16 -> 2026-12-17): spot -0.0%; IV 12.27% (-1.25 pts); PCR 0.69 (+0.09); call wall 27,500->27,000; put wall 25,200->25,500",
+      "BANKNIFTY (2026-12-16 -> 2026-12-17): spot +0.5%; IV 15.87% (-1.27 pts); PCR 0.80 (+0.05); put wall 65,000->60,000",
+      "FINNIFTY (2026-12-16 -> 2026-12-17): spot -0.1%; IV 17.60% (-1.05 pts); PCR 0.54 (-0.13); call wall 29,100->29,500",
+      "MIDCPNIFTY (2026-12-16 -> 2026-12-17): spot +0.3%; IV 15.97% (-1.01 pts); PCR 0.71 (-0.01); walls unchanged",
+      "HDFCBANK (2026-12-16 -> 2026-12-17): spot -0.2%; IV 18.10% (-1.07 pts); PCR 0.65 (+0.00); walls unchanged",
+      "RELIANCE (2026-12-16 -> 2026-12-17): spot +0.3%; IV 20.02% (-1.08 pts); PCR 0.40 (-0.01); walls unchanged",
+      "NIFTY realized vol 21d 15.88% (+0.32)"
+    ],
+    "raw": {
+      "fii_dod": -2440,
+      "fii_wow": -13490,
+      "vix_delta": 0.3299999237060547,
+      "rank_delta": 3.1746031746031775,
+      "rv21_delta": 0.3217380806672665
+    },
+    "symbols": {
+      "NIFTY": {
+        "iv_delta": -1.25,
+        "pcr_delta": 0.08900000000000008,
+        "walls_changed": true
+      },
+      "BANKNIFTY": {
+        "iv_delta": -1.2700000000000014,
+        "pcr_delta": 0.04600000000000004,
+        "walls_changed": true
+      },
+      "FINNIFTY": {
+        "iv_delta": -1.0499999999999972,
+        "pcr_delta": -0.129,
+        "walls_changed": true
+      },
+      "MIDCPNIFTY": {
+        "iv_delta": -1.0099999999999998,
+        "pcr_delta": -0.0050000000000000044,
+        "walls_changed": false
+      },
+      "HDFCBANK": {
+        "iv_delta": -1.0700000000000003,
+        "pcr_delta": 0.0,
+        "walls_changed": false
+      },
+      "RELIANCE": {
+        "iv_delta": -1.0800000000000018,
+        "pcr_delta": -0.00599999999999995,
+        "walls_changed": false
+      }
+    }
+  }
+}
