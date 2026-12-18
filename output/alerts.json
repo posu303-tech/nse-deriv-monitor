@@ -1,4 +1,9 @@
 {
-  "fired": [],
-  "evaluated": "/home/runner/work/nse-deriv-monitor/nse-deriv-monitor/output/monitor_20261218_0049.json"
+  "fired": [
+    "iv_rv_gap"
+  ],
+  "delivered": [
+    "github-issue"
+  ],
+  "at": "2026-12-19T00:45:58+05:30"
 }
