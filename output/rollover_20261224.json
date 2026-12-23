@@ -1,0 +1,1584 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T01:42:01+05:30",
+  "anchor_expiry": "2026-12-29",
+  "days_to_expiry": 5,
+  "last_data_date": "2026-12-23",
+  "current": {
+    "NIFTY": {
+      "date": "2026-12-23",
+      "near_expiry": "2026-12-29",
+      "next_expiry": "2027-01-25",
+      "days_to_expiry": 6,
+      "near_oi": 10859485.0,
+      "next_oi": 3651375.0,
+      "near_settle": 25502.2,
+      "next_settle": 25667.2,
+      "roll_pct": 25.163050294744764,
+      "spread": 165.0,
+      "spread_pct": 0.6470030036624291,
+      "near_oi_chg": -1270945.0,
+      "next_oi_chg": 2228525.0,
+      "roll_pct_prev": 10.498196746470228,
+      "spread_prev": 181.20000000000073,
+      "thin_next": false,
+      "note": "roll-in accelerating; positions carried to next month; carry premium narrowed"
+    },
+    "BANKNIFTY": {
+      "date": "2026-12-23",
+      "near_expiry": "2026-12-29",
+      "next_expiry": "2027-01-25",
+      "days_to_expiry": 6,
+      "near_oi": 1290660.0,
+      "next_oi": 511200.0,
+      "near_settle": 62973.4,
+      "next_settle": 63426.8,
+      "roll_pct": 28.37068362691885,
+      "spread": 453.40000000000146,
+      "spread_pct": 0.7199865339968963,
+      "near_oi_chg": -397980.0,
+      "next_oi_chg": 297090.0,
+      "roll_pct_prev": 11.252660622782814,
+      "spread_prev": 423.3999999999942,
+      "thin_next": false,
+      "note": "roll-in accelerating; positions carried to next month; carry premium widened"
+    },
+    "FINNIFTY": {
+      "date": "2026-12-23",
+      "near_expiry": "2026-12-29",
+      "next_expiry": "2027-01-25",
+      "days_to_expiry": 6,
+      "near_oi": 14340.0,
+      "next_oi": 540.0,
+      "near_settle": 28407.3,
+      "next_settle": 28539.57,
+      "roll_pct": 3.6290322580645165,
+      "spread": 132.27000000000044,
+      "spread_pct": 0.4656197526692098,
+      "near_oi_chg": -1320.0,
+      "next_oi_chg": 540.0,
+      "roll_pct_prev": 0.0,
+      "spread_prev": 96.59000000000015,
+      "thin_next": true,
+      "note": "roll-in accelerating; positions carried to next month; next-month OI thin (spread unreliable)"
+    },
+    "MIDCPNIFTY": {
+      "date": "2026-12-23",
+      "near_expiry": "2026-12-29",
+      "next_expiry": "2027-01-25",
+      "days_to_expiry": 6,
+      "near_oi": 1488240.0,
+      "next_oi": 638520.0,
+      "near_settle": 14287.9,
+      "next_settle": 14315.15,
+      "roll_pct": 30.023133780962592,
+      "spread": 27.25,
+      "spread_pct": 0.19072081971458366,
+      "near_oi_chg": -264000.0,
+      "next_oi_chg": 553680.0,
+      "roll_pct_prev": 4.618198445358939,
+      "spread_prev": 70.45000000000073,
+      "thin_next": false,
+      "note": "roll-in accelerating; positions carried to next month; carry premium narrowed"
+    },
+    "HDFCBANK": {
+      "date": "2026-12-23",
+      "near_expiry": "2026-12-29",
+      "next_expiry": "2027-01-25",
+      "days_to_expiry": 6,
+      "near_oi": 119458300.0,
+      "next_oi": 117692250.0,
+      "near_settle": 864.9,
+      "next_settle": 870.85,
+      "roll_pct": 49.627652139115845,
+      "spread": 5.9500000000000455,
+      "spread_pct": 0.6879408024049076,
+      "near_oi_chg": -102900850.0,
+      "next_oi_chg": 107015250.0,
+      "roll_pct_prev": 4.581692582888964,
+      "spread_prev": 6.099999999999909,
+      "thin_next": false,
+      "note": "roll-in accelerating; positions carried to next month"
+    },
+    "RELIANCE": {
+      "date": "2026-12-23",
+      "near_expiry": "2026-12-29",
+      "next_expiry": "2027-01-25",
+      "days_to_expiry": 6,
+      "near_oi": 107760500.0,
+      "next_oi": 110539000.0,
+      "near_settle": 1233.7,
+      "next_settle": 1242.3,
+      "roll_pct": 50.636396327064425,
+      "spread": 8.599999999999909,
+      "spread_pct": 0.6970900543081713,
+      "near_oi_chg": -43399000.0,
+      "next_oi_chg": 38859500.0,
+      "roll_pct_prev": 32.16649688788767,
+      "spread_prev": 9.099999999999909,
+      "thin_next": false,
+      "note": "roll-in accelerating; positions carried to next month"
+    }
+  },
+  "trajectories": {
+    "NIFTY": [
+      {
+        "date": "2026-12-10",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 19,
+        "near_oi": 11558235.0,
+        "next_oi": 1260675.0,
+        "near_settle": 25840.8,
+        "next_settle": 26012.7,
+        "roll_pct": 9.834494508503452,
+        "spread": 171.90000000000146
+      },
+      {
+        "date": "2026-12-11",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 18,
+        "near_oi": 11736075.0,
+        "next_oi": 1240655.0,
+        "near_settle": 26016.7,
+        "next_settle": 26190.3,
+        "roll_pct": 9.56061349816171,
+        "spread": 173.59999999999854
+      },
+      {
+        "date": "2026-12-14",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 15,
+        "near_oi": 11786190.0,
+        "next_oi": 1277055.0,
+        "near_settle": 25932.8,
+        "next_settle": 26110.0,
+        "roll_pct": 9.77594005164873,
+        "spread": 177.20000000000073
+      },
+      {
+        "date": "2026-12-15",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 14,
+        "near_oi": 11738610.0,
+        "next_oi": 1287780.0,
+        "near_settle": 26025.6,
+        "next_settle": 26204.0,
+        "roll_pct": 9.885931558935361,
+        "spread": 178.40000000000146
+      },
+      {
+        "date": "2026-12-16",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 13,
+        "near_oi": 12130430.0,
+        "next_oi": 1422850.0,
+        "near_settle": 25733.2,
+        "next_settle": 25914.4,
+        "roll_pct": 10.498196746470228,
+        "spread": 181.20000000000073
+      },
+      {
+        "date": "2026-12-17",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 12,
+        "near_oi": 12040730.0,
+        "next_oi": 1505205.0,
+        "near_settle": 25706.5,
+        "next_settle": 25885.2,
+        "roll_pct": 11.111857542502603,
+        "spread": 178.70000000000073
+      },
+      {
+        "date": "2026-12-18",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 11,
+        "near_oi": 11893440.0,
+        "next_oi": 1527955.0,
+        "near_settle": 25821.1,
+        "next_settle": 25998.5,
+        "roll_pct": 11.384472329441165,
+        "spread": 177.40000000000146
+      },
+      {
+        "date": "2026-12-21",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 8,
+        "near_oi": 12009010.0,
+        "next_oi": 1809145.0,
+        "near_settle": 25597.4,
+        "next_settle": 25770.8,
+        "roll_pct": 13.092522120355433,
+        "spread": 173.39999999999782
+      },
+      {
+        "date": "2026-12-22",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 7,
+        "near_oi": 11652745.0,
+        "next_oi": 2331875.0,
+        "near_settle": 25499.9,
+        "next_settle": 25669.8,
+        "roll_pct": 16.674568204212914,
+        "spread": 169.89999999999782
+      },
+      {
+        "date": "2026-12-23",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 6,
+        "near_oi": 10859485.0,
+        "next_oi": 3651375.0,
+        "near_settle": 25502.2,
+        "next_settle": 25667.2,
+        "roll_pct": 25.163050294744764,
+        "spread": 165.0
+      }
+    ],
+    "BANKNIFTY": [
+      {
+        "date": "2026-12-10",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 19,
+        "near_oi": 1709580.0,
+        "next_oi": 168600.0,
+        "near_settle": 64252.4,
+        "next_settle": 64648.6,
+        "roll_pct": 8.976775388940357,
+        "spread": 396.1999999999971
+      },
+      {
+        "date": "2026-12-11",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 18,
+        "near_oi": 1719420.0,
+        "next_oi": 173850.0,
+        "near_settle": 64816.0,
+        "next_settle": 65180.4,
+        "roll_pct": 9.182525471802753,
+        "spread": 364.40000000000146
+      },
+      {
+        "date": "2026-12-14",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 15,
+        "near_oi": 1719060.0,
+        "next_oi": 183960.0,
+        "near_settle": 64438.4,
+        "next_settle": 64843.0,
+        "roll_pct": 9.666740233943942,
+        "spread": 404.59999999999854
+      },
+      {
+        "date": "2026-12-15",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 14,
+        "near_oi": 1673550.0,
+        "next_oi": 190620.0,
+        "near_settle": 64481.8,
+        "next_settle": 64885.8,
+        "roll_pct": 10.225462270071937,
+        "spread": 404.0
+      },
+      {
+        "date": "2026-12-16",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 13,
+        "near_oi": 1688640.0,
+        "next_oi": 214110.0,
+        "near_settle": 63508.8,
+        "next_settle": 63932.2,
+        "roll_pct": 11.252660622782814,
+        "spread": 423.3999999999942
+      },
+      {
+        "date": "2026-12-17",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 12,
+        "near_oi": 1622790.0,
+        "next_oi": 211710.0,
+        "near_settle": 63799.0,
+        "next_settle": 64198.0,
+        "roll_pct": 11.540474243663123,
+        "spread": 399.0
+      },
+      {
+        "date": "2026-12-18",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 11,
+        "near_oi": 1539060.0,
+        "next_oi": 209820.0,
+        "near_settle": 64111.6,
+        "next_settle": 64518.2,
+        "roll_pct": 11.997392616989158,
+        "spread": 406.59999999999854
+      },
+      {
+        "date": "2026-12-21",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 8,
+        "near_oi": 1524090.0,
+        "next_oi": 253890.0,
+        "near_settle": 63050.4,
+        "next_settle": 63514.0,
+        "roll_pct": 14.279688185468903,
+        "spread": 463.59999999999854
+      },
+      {
+        "date": "2026-12-22",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 7,
+        "near_oi": 1400550.0,
+        "next_oi": 318000.0,
+        "near_settle": 62872.8,
+        "next_settle": 63312.8,
+        "roll_pct": 18.503971371214107,
+        "spread": 440.0
+      },
+      {
+        "date": "2026-12-23",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 6,
+        "near_oi": 1290660.0,
+        "next_oi": 511200.0,
+        "near_settle": 62973.4,
+        "next_settle": 63426.8,
+        "roll_pct": 28.37068362691885,
+        "spread": 453.40000000000146
+      }
+    ],
+    "FINNIFTY": [
+      {
+        "date": "2026-12-21",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 8,
+        "near_oi": 15660.0,
+        "next_oi": 60.0,
+        "near_settle": 28532.2,
+        "next_settle": 28610.65,
+        "roll_pct": 0.38167938931297707,
+        "spread": 78.45000000000073
+      },
+      {
+        "date": "2026-12-22",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 7,
+        "near_oi": 14760.0,
+        "next_oi": 480.0,
+        "near_settle": 28295.7,
+        "next_settle": 28459.9,
+        "roll_pct": 3.149606299212598,
+        "spread": 164.20000000000073
+      },
+      {
+        "date": "2026-12-23",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 6,
+        "near_oi": 14340.0,
+        "next_oi": 540.0,
+        "near_settle": 28407.3,
+        "next_settle": 28539.57,
+        "roll_pct": 3.6290322580645165,
+        "spread": 132.27000000000044
+      }
+    ],
+    "MIDCPNIFTY": [
+      {
+        "date": "2026-12-10",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 19,
+        "near_oi": 1679880.0,
+        "next_oi": 75240.0,
+        "near_settle": 14531.45,
+        "next_settle": 14597.65,
+        "roll_pct": 4.286886366744154,
+        "spread": 66.19999999999891
+      },
+      {
+        "date": "2026-12-11",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 18,
+        "near_oi": 1714080.0,
+        "next_oi": 77520.0,
+        "near_settle": 14590.05,
+        "next_settle": 14655.05,
+        "roll_pct": 4.3268586738111185,
+        "spread": 65.0
+      },
+      {
+        "date": "2026-12-14",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 15,
+        "near_oi": 1714320.0,
+        "next_oi": 80280.0,
+        "near_settle": 14498.65,
+        "next_settle": 14569.4,
+        "roll_pct": 4.473420260782348,
+        "spread": 70.75
+      },
+      {
+        "date": "2026-12-15",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 14,
+        "near_oi": 1736160.0,
+        "next_oi": 81840.0,
+        "near_settle": 14570.05,
+        "next_settle": 14642.6,
+        "roll_pct": 4.5016501650165015,
+        "spread": 72.55000000000109
+      },
+      {
+        "date": "2026-12-16",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 13,
+        "near_oi": 1752240.0,
+        "next_oi": 84840.0,
+        "near_settle": 14503.0,
+        "next_settle": 14573.45,
+        "roll_pct": 4.618198445358939,
+        "spread": 70.45000000000073
+      },
+      {
+        "date": "2026-12-17",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 12,
+        "near_oi": 1893120.0,
+        "next_oi": 91680.0,
+        "near_settle": 14559.05,
+        "next_settle": 14626.65,
+        "roll_pct": 4.619105199516324,
+        "spread": 67.60000000000036
+      },
+      {
+        "date": "2026-12-18",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 11,
+        "near_oi": 1891800.0,
+        "next_oi": 93240.0,
+        "near_settle": 14622.45,
+        "next_settle": 14679.95,
+        "roll_pct": 4.697134566557852,
+        "spread": 57.5
+      },
+      {
+        "date": "2026-12-21",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 8,
+        "near_oi": 1866480.0,
+        "next_oi": 126120.0,
+        "near_settle": 14448.6,
+        "next_settle": 14498.6,
+        "roll_pct": 6.329418849744053,
+        "spread": 50.0
+      },
+      {
+        "date": "2026-12-22",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 7,
+        "near_oi": 1813920.0,
+        "next_oi": 243120.0,
+        "near_settle": 14284.25,
+        "next_settle": 14330.75,
+        "roll_pct": 11.81892427954731,
+        "spread": 46.5
+      },
+      {
+        "date": "2026-12-23",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 6,
+        "near_oi": 1488240.0,
+        "next_oi": 638520.0,
+        "near_settle": 14287.9,
+        "next_settle": 14315.15,
+        "roll_pct": 30.023133780962592,
+        "spread": 27.25
+      }
+    ],
+    "HDFCBANK": [
+      {
+        "date": "2026-12-10",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 19,
+        "near_oi": 227072300.0,
+        "next_oi": 9520500.0,
+        "near_settle": 860.7,
+        "next_settle": 866.3,
+        "roll_pct": 4.024002421037327,
+        "spread": 5.599999999999909
+      },
+      {
+        "date": "2026-12-11",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 18,
+        "near_oi": 225793750.0,
+        "next_oi": 9530250.0,
+        "near_settle": 873.0,
+        "next_settle": 879.35,
+        "roll_pct": 4.04984192007615,
+        "spread": 6.350000000000023
+      },
+      {
+        "date": "2026-12-14",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 15,
+        "near_oi": 224983850.0,
+        "next_oi": 9831750.0,
+        "near_settle": 875.1,
+        "next_settle": 881.1,
+        "roll_pct": 4.187008869938794,
+        "spread": 6.0
+      },
+      {
+        "date": "2026-12-15",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 14,
+        "near_oi": 223815150.0,
+        "next_oi": 10050000.0,
+        "near_settle": 878.1,
+        "next_settle": 884.75,
+        "roll_pct": 4.297348279553409,
+        "spread": 6.649999999999977
+      },
+      {
+        "date": "2026-12-16",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 13,
+        "near_oi": 222359150.0,
+        "next_oi": 10677000.0,
+        "near_settle": 878.45,
+        "next_settle": 884.55,
+        "roll_pct": 4.581692582888964,
+        "spread": 6.099999999999909
+      },
+      {
+        "date": "2026-12-17",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 12,
+        "near_oi": 223125500.0,
+        "next_oi": 11919000.0,
+        "near_settle": 876.2,
+        "next_settle": 882.5,
+        "roll_pct": 5.070954649013272,
+        "spread": 6.2999999999999545
+      },
+      {
+        "date": "2026-12-18",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 11,
+        "near_oi": 218795200.0,
+        "next_oi": 16893000.0,
+        "near_settle": 880.6,
+        "next_settle": 887.0,
+        "roll_pct": 7.167520478326875,
+        "spread": 6.399999999999977
+      },
+      {
+        "date": "2026-12-21",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 8,
+        "near_oi": 207114700.0,
+        "next_oi": 26310000.0,
+        "near_settle": 873.1,
+        "next_settle": 879.3,
+        "roll_pct": 11.27130076637134,
+        "spread": 6.199999999999932
+      },
+      {
+        "date": "2026-12-22",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 7,
+        "near_oi": 183485250.0,
+        "next_oi": 50305500.0,
+        "near_settle": 866.35,
+        "next_settle": 872.65,
+        "roll_pct": 21.517318371235817,
+        "spread": 6.2999999999999545
+      },
+      {
+        "date": "2026-12-23",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 6,
+        "near_oi": 119458300.0,
+        "next_oi": 117692250.0,
+        "near_settle": 864.9,
+        "next_settle": 870.85,
+        "roll_pct": 49.627652139115845,
+        "spread": 5.9500000000000455
+      }
+    ],
+    "RELIANCE": [
+      {
+        "date": "2026-12-10",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 19,
+        "near_oi": 157163500.0,
+        "next_oi": 67147000.0,
+        "near_settle": 1285.6,
+        "next_settle": 1294.6,
+        "roll_pct": 29.934844779892156,
+        "spread": 9.0
+      },
+      {
+        "date": "2026-12-11",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 18,
+        "near_oi": 154922500.0,
+        "next_oi": 67815000.0,
+        "near_settle": 1291.0,
+        "next_settle": 1300.7,
+        "roll_pct": 30.446152982771203,
+        "spread": 9.700000000000045
+      },
+      {
+        "date": "2026-12-14",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 15,
+        "near_oi": 154383000.0,
+        "next_oi": 68496500.0,
+        "near_settle": 1285.7,
+        "next_settle": 1295.0,
+        "roll_pct": 30.732525871603265,
+        "spread": 9.299999999999955
+      },
+      {
+        "date": "2026-12-15",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 14,
+        "near_oi": 153018000.0,
+        "next_oi": 69236000.0,
+        "near_settle": 1276.3,
+        "next_settle": 1285.9,
+        "roll_pct": 31.15174530042204,
+        "spread": 9.600000000000136
+      },
+      {
+        "date": "2026-12-16",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 13,
+        "near_oi": 151159500.0,
+        "next_oi": 71679500.0,
+        "near_settle": 1245.7,
+        "next_settle": 1254.8,
+        "roll_pct": 32.16649688788767,
+        "spread": 9.099999999999909
+      },
+      {
+        "date": "2026-12-17",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 12,
+        "near_oi": 147424000.0,
+        "next_oi": 76987500.0,
+        "near_settle": 1244.8,
+        "next_settle": 1251.8,
+        "roll_pct": 34.3063969538103,
+        "spread": 7.0
+      },
+      {
+        "date": "2026-12-18",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 11,
+        "near_oi": 144741000.0,
+        "next_oi": 78116500.0,
+        "near_settle": 1251.3,
+        "next_settle": 1261.2,
+        "roll_pct": 35.052219467597006,
+        "spread": 9.900000000000091
+      },
+      {
+        "date": "2026-12-21",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 8,
+        "near_oi": 138294500.0,
+        "next_oi": 83951500.0,
+        "near_settle": 1235.7,
+        "next_settle": 1244.2,
+        "roll_pct": 37.77413316775105,
+        "spread": 8.5
+      },
+      {
+        "date": "2026-12-22",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 7,
+        "near_oi": 130004500.0,
+        "next_oi": 89693000.0,
+        "near_settle": 1234.6,
+        "next_settle": 1242.9,
+        "roll_pct": 40.82568076559816,
+        "spread": 8.300000000000182
+      },
+      {
+        "date": "2026-12-23",
+        "near_expiry": "2026-12-29",
+        "next_expiry": "2027-01-25",
+        "dte": 6,
+        "near_oi": 107760500.0,
+        "next_oi": 110539000.0,
+        "near_settle": 1233.7,
+        "next_settle": 1242.3,
+        "roll_pct": 50.636396327064425,
+        "spread": 8.599999999999909
+      }
+    ]
+  },
+  "cycle_history": {
+    "NIFTY": {
+      "cycles": [
+        {
+          "expiry": "2026-11-23",
+          "final": {
+            "date": "2026-11-20",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 3,
+            "near_oi": 6692205.0,
+            "next_oi": 7682610.0,
+            "near_settle": 25775.3,
+            "next_settle": 25931.9,
+            "roll_pct": 53.44493129128966,
+            "spread": 156.60000000000218
+          },
+          "at_offset": {
+            "date": "2026-11-18",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 5,
+            "near_oi": 10643360.0,
+            "next_oi": 3183505.0,
+            "near_settle": 25239.3,
+            "next_settle": 25404.6,
+            "roll_pct": 23.02405498281787,
+            "spread": 165.29999999999927
+          }
+        },
+        {
+          "expiry": "2026-10-27",
+          "final": {
+            "date": "2026-10-26",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 1,
+            "near_oi": 8220485.0,
+            "next_oi": 12245480.0,
+            "near_settle": 22767.3,
+            "next_settle": 22891.4,
+            "roll_pct": 59.83338679607827,
+            "spread": 124.10000000000218
+          },
+          "at_offset": {
+            "date": "2026-10-22",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 5,
+            "near_oi": 13810940.0,
+            "next_oi": 5913570.0,
+            "near_settle": 22711.3,
+            "next_settle": 22801.5,
+            "roll_pct": 29.980820816334603,
+            "spread": 90.20000000000073
+          }
+        },
+        {
+          "expiry": "2026-09-29",
+          "final": {
+            "date": "2026-09-28",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 1,
+            "near_oi": 8852025.0,
+            "next_oi": 13541970.0,
+            "near_settle": 22819.6,
+            "next_settle": 22910.7,
+            "roll_pct": 60.47143441802144,
+            "spread": 91.10000000000218
+          },
+          "at_offset": {
+            "date": "2026-09-24",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 5,
+            "near_oi": 14023100.0,
+            "next_oi": 8160295.0,
+            "near_settle": 23108.6,
+            "next_settle": 23186.1,
+            "roll_pct": 36.785600220344996,
+            "spread": 77.5
+          }
+        },
+        {
+          "expiry": "2026-08-25",
+          "final": {
+            "date": "2026-08-24",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 1,
+            "near_oi": 6193265.0,
+            "next_oi": 10149945.0,
+            "near_settle": 24209.6,
+            "next_settle": 24324.1,
+            "roll_pct": 62.10496591550865,
+            "spread": 114.5
+          },
+          "at_offset": {
+            "date": "2026-08-20",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 5,
+            "near_oi": 10834655.0,
+            "next_oi": 5115240.0,
+            "near_settle": 24293.0,
+            "next_settle": 24392.6,
+            "roll_pct": 32.070681343043326,
+            "spread": 99.59999999999854
+          }
+        }
+      ],
+      "avg": {
+        "final_avg": 58.963679605224506,
+        "final_n": 4,
+        "offset_avg": 30.4652893406352,
+        "offset_n": 4
+      }
+    },
+    "BANKNIFTY": {
+      "cycles": [
+        {
+          "expiry": "2026-11-23",
+          "final": {
+            "date": "2026-11-20",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 3,
+            "near_oi": 1074240.0,
+            "next_oi": 1258890.0,
+            "near_settle": 64556.6,
+            "next_settle": 64879.2,
+            "roll_pct": 53.95713054994793,
+            "spread": 322.59999999999854
+          },
+          "at_offset": {
+            "date": "2026-11-18",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 5,
+            "near_oi": 1742850.0,
+            "next_oi": 527040.0,
+            "near_settle": 61946.8,
+            "next_settle": 62391.4,
+            "roll_pct": 23.218746282859524,
+            "spread": 444.59999999999854
+          }
+        },
+        {
+          "expiry": "2026-10-27",
+          "final": {
+            "date": "2026-10-26",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 1,
+            "near_oi": 927990.0,
+            "next_oi": 1772370.0,
+            "near_settle": 54378.0,
+            "next_settle": 54772.6,
+            "roll_pct": 65.6345820557259,
+            "spread": 394.59999999999854
+          },
+          "at_offset": {
+            "date": "2026-10-22",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 5,
+            "near_oi": 1893150.0,
+            "next_oi": 644100.0,
+            "near_settle": 54961.4,
+            "next_settle": 55257.8,
+            "roll_pct": 25.385752290866094,
+            "spread": 296.40000000000146
+          }
+        },
+        {
+          "expiry": "2026-09-29",
+          "final": {
+            "date": "2026-09-28",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 1,
+            "near_oi": 991260.0,
+            "next_oi": 1781610.0,
+            "near_settle": 54556.2,
+            "next_settle": 54854.6,
+            "roll_pct": 64.25147951400535,
+            "spread": 298.40000000000146
+          },
+          "at_offset": {
+            "date": "2026-09-24",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 5,
+            "near_oi": 1772310.0,
+            "next_oi": 860100.0,
+            "near_settle": 55616.0,
+            "next_settle": 55897.2,
+            "roll_pct": 32.67348171447457,
+            "spread": 281.1999999999971
+          }
+        },
+        {
+          "expiry": "2026-08-25",
+          "final": {
+            "date": "2026-08-24",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 1,
+            "near_oi": 839910.0,
+            "next_oi": 1433820.0,
+            "near_settle": 57437.0,
+            "next_settle": 57756.4,
+            "roll_pct": 63.06025781425235,
+            "spread": 319.40000000000146
+          },
+          "at_offset": {
+            "date": "2026-08-20",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 5,
+            "near_oi": 1882470.0,
+            "next_oi": 440430.0,
+            "near_settle": 57638.6,
+            "next_settle": 57967.8,
+            "roll_pct": 18.960351285031642,
+            "spread": 329.20000000000437
+          }
+        }
+      ],
+      "avg": {
+        "final_avg": 61.725862483482885,
+        "final_n": 4,
+        "offset_avg": 25.059582893307958,
+        "offset_n": 4
+      }
+    },
+    "FINNIFTY": {
+      "cycles": [
+        {
+          "expiry": "2026-11-23",
+          "final": {
+            "date": "2026-11-20",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 3,
+            "near_oi": 25620.0,
+            "next_oi": 4200.0,
+            "near_settle": 28824.4,
+            "next_settle": 28982.0,
+            "roll_pct": 14.084507042253522,
+            "spread": 157.59999999999854
+          },
+          "at_offset": {
+            "date": "2026-11-18",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 5,
+            "near_oi": 28320.0,
+            "next_oi": 1200.0,
+            "near_settle": 27968.8,
+            "next_settle": 28066.6,
+            "roll_pct": 4.0650406504065035,
+            "spread": 97.79999999999927
+          }
+        },
+        {
+          "expiry": "2026-10-27",
+          "final": {
+            "date": "2026-10-26",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 1,
+            "near_oi": 17820.0,
+            "next_oi": 15960.0,
+            "near_settle": 24504.7,
+            "next_settle": 24542.1,
+            "roll_pct": 47.246891651865006,
+            "spread": 37.39999999999782
+          },
+          "at_offset": {
+            "date": "2026-10-22",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 5,
+            "near_oi": 23460.0,
+            "next_oi": 2340.0,
+            "near_settle": 24682.0,
+            "next_settle": 24895.3,
+            "roll_pct": 9.069767441860465,
+            "spread": 213.29999999999927
+          }
+        },
+        {
+          "expiry": "2026-09-29",
+          "final": {
+            "date": "2026-09-28",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 1,
+            "near_oi": 29280.0,
+            "next_oi": 9780.0,
+            "near_settle": 24693.7,
+            "next_settle": 24935.1,
+            "roll_pct": 25.038402457757297,
+            "spread": 241.39999999999782
+          },
+          "at_offset": {
+            "date": "2026-09-24",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 5,
+            "near_oi": 30960.0,
+            "next_oi": 1980.0,
+            "near_settle": 25055.0,
+            "next_settle": 25223.7,
+            "roll_pct": 6.0109289617486334,
+            "spread": 168.70000000000073
+          }
+        },
+        {
+          "expiry": "2026-08-25",
+          "final": {
+            "date": "2026-08-24",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 1,
+            "near_oi": 37440.0,
+            "next_oi": 6660.0,
+            "near_settle": 26139.1,
+            "next_settle": 26364.3,
+            "roll_pct": 15.10204081632653,
+            "spread": 225.20000000000073
+          },
+          "at_offset": {
+            "date": "2026-08-20",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 5,
+            "near_oi": 40320.0,
+            "next_oi": 2100.0,
+            "near_settle": 26280.9,
+            "next_settle": 26470.0,
+            "roll_pct": 4.9504950495049505,
+            "spread": 189.09999999999854
+          }
+        }
+      ],
+      "avg": {
+        "final_avg": 25.36796049205059,
+        "final_n": 4,
+        "offset_avg": 6.024058025880138,
+        "offset_n": 4
+      }
+    },
+    "MIDCPNIFTY": {
+      "cycles": [
+        {
+          "expiry": "2026-11-23",
+          "final": {
+            "date": "2026-11-20",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 3,
+            "near_oi": 778680.0,
+            "next_oi": 1678320.0,
+            "near_settle": 14297.9,
+            "next_settle": 14319.2,
+            "roll_pct": 68.3076923076923,
+            "spread": 21.30000000000109
+          },
+          "at_offset": {
+            "date": "2026-11-18",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 5,
+            "near_oi": 1630680.0,
+            "next_oi": 695640.0,
+            "near_settle": 14071.9,
+            "next_settle": 14130.95,
+            "roll_pct": 29.903022799958734,
+            "spread": 59.05000000000109
+          }
+        },
+        {
+          "expiry": "2026-10-27",
+          "final": {
+            "date": "2026-10-26",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 1,
+            "near_oi": 837000.0,
+            "next_oi": 1873320.0,
+            "near_settle": 13149.4,
+            "next_settle": 13209.75,
+            "roll_pct": 69.11803772248295,
+            "spread": 60.350000000000364
+          },
+          "at_offset": {
+            "date": "2026-10-22",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 5,
+            "near_oi": 1779720.0,
+            "next_oi": 840360.0,
+            "near_settle": 13288.55,
+            "next_settle": 13310.9,
+            "roll_pct": 32.07382980672346,
+            "spread": 22.350000000000364
+          }
+        },
+        {
+          "expiry": "2026-09-29",
+          "final": {
+            "date": "2026-09-28",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 1,
+            "near_oi": 1171320.0,
+            "next_oi": 2398080.0,
+            "near_settle": 13762.6,
+            "next_settle": 13794.8,
+            "roll_pct": 67.18440073962012,
+            "spread": 32.19999999999891
+          },
+          "at_offset": {
+            "date": "2026-09-24",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 5,
+            "near_oi": 2275920.0,
+            "next_oi": 1138560.0,
+            "near_settle": 14045.3,
+            "next_settle": 14029.7,
+            "roll_pct": 33.345048147887816,
+            "spread": -15.599999999998545
+          }
+        },
+        {
+          "expiry": "2026-08-25",
+          "final": {
+            "date": "2026-08-24",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 1,
+            "near_oi": 504000.0,
+            "next_oi": 1374000.0,
+            "near_settle": 14892.1,
+            "next_settle": 14896.8,
+            "roll_pct": 73.1629392971246,
+            "spread": 4.699999999998909
+          },
+          "at_offset": {
+            "date": "2026-08-20",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 5,
+            "near_oi": 1422240.0,
+            "next_oi": 438840.0,
+            "near_settle": 14889.85,
+            "next_settle": 14937.95,
+            "roll_pct": 23.57985685730866,
+            "spread": 48.100000000000364
+          }
+        }
+      ],
+      "avg": {
+        "final_avg": 69.44326751672999,
+        "final_n": 4,
+        "offset_avg": 29.725439402969666,
+        "offset_n": 4
+      }
+    },
+    "HDFCBANK": {
+      "cycles": [
+        {
+          "expiry": "2026-11-23",
+          "final": {
+            "date": "2026-11-20",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 3,
+            "near_oi": 50455600.0,
+            "next_oi": 247046150.0,
+            "near_settle": 844.35,
+            "next_settle": 850.7,
+            "roll_pct": 83.04023421710964,
+            "spread": 6.350000000000023
+          },
+          "at_offset": {
+            "date": "2026-11-18",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 5,
+            "near_oi": 174144100.0,
+            "next_oi": 129055550.0,
+            "near_settle": 806.05,
+            "next_settle": 812.1,
+            "roll_pct": 42.56454451711933,
+            "spread": 6.050000000000068
+          }
+        },
+        {
+          "expiry": "2026-10-27",
+          "final": {
+            "date": "2026-10-26",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 1,
+            "near_oi": 62349950.0,
+            "next_oi": 294239400.0,
+            "near_settle": 689.15,
+            "next_settle": 692.8,
+            "roll_pct": 82.51491526597752,
+            "spread": 3.6499999999999773
+          },
+          "at_offset": {
+            "date": "2026-10-22",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 5,
+            "near_oi": 193731850.0,
+            "next_oi": 162806150.0,
+            "near_settle": 695.8,
+            "next_settle": 699.35,
+            "roll_pct": 45.66305695325604,
+            "spread": 3.550000000000068
+          }
+        },
+        {
+          "expiry": "2026-09-29",
+          "final": {
+            "date": "2026-09-28",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 1,
+            "near_oi": 70253300.0,
+            "next_oi": 313697150.0,
+            "near_settle": 719.9,
+            "next_settle": 723.55,
+            "roll_pct": 81.70250874819915,
+            "spread": 3.6499999999999773
+          },
+          "at_offset": {
+            "date": "2026-09-24",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 5,
+            "near_oi": 196798550.0,
+            "next_oi": 190689850.0,
+            "near_settle": 730.7,
+            "next_settle": 734.4,
+            "roll_pct": 49.21175704872714,
+            "spread": 3.699999999999932
+          }
+        },
+        {
+          "expiry": "2026-08-25",
+          "final": {
+            "date": "2026-08-24",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 1,
+            "near_oi": 62507900.0,
+            "next_oi": 301768350.0,
+            "near_settle": 727.7,
+            "next_settle": 732.0,
+            "roll_pct": 82.84052281750456,
+            "spread": 4.2999999999999545
+          },
+          "at_offset": {
+            "date": "2026-08-20",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 5,
+            "near_oi": 186963400.0,
+            "next_oi": 183569750.0,
+            "near_settle": 727.4,
+            "next_settle": 731.8,
+            "roll_pct": 49.542058517571235,
+            "spread": 4.399999999999977
+          }
+        }
+      ],
+      "avg": {
+        "final_avg": 82.52454526219772,
+        "final_n": 4,
+        "offset_avg": 46.74535425916844,
+        "offset_n": 4
+      }
+    },
+    "RELIANCE": {
+      "cycles": [
+        {
+          "expiry": "2026-11-23",
+          "final": {
+            "date": "2026-11-20",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 3,
+            "near_oi": 28180000.0,
+            "next_oi": 121814500.0,
+            "near_settle": 1373.1,
+            "next_settle": 1384.5,
+            "roll_pct": 81.21264446363034,
+            "spread": 11.400000000000091
+          },
+          "at_offset": {
+            "date": "2026-11-18",
+            "near_expiry": "2026-11-23",
+            "next_expiry": "2026-12-29",
+            "dte": 5,
+            "near_oi": 68557000.0,
+            "next_oi": 80244500.0,
+            "near_settle": 1364.9,
+            "next_settle": 1376.2,
+            "roll_pct": 53.927211755257844,
+            "spread": 11.299999999999955
+          }
+        },
+        {
+          "expiry": "2026-10-27",
+          "final": {
+            "date": "2026-10-26",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 1,
+            "near_oi": 27791500.0,
+            "next_oi": 125224000.0,
+            "near_settle": 1200.5,
+            "next_settle": 1207.0,
+            "roll_pct": 81.83746091082276,
+            "spread": 6.5
+          },
+          "at_offset": {
+            "date": "2026-10-22",
+            "near_expiry": "2026-10-27",
+            "next_expiry": "2026-11-23",
+            "dte": 5,
+            "near_oi": 90945000.0,
+            "next_oi": 67243500.0,
+            "near_settle": 1190.9,
+            "next_settle": 1197.2,
+            "roll_pct": 42.50846300457998,
+            "spread": 6.2999999999999545
+          }
+        },
+        {
+          "expiry": "2026-09-29",
+          "final": {
+            "date": "2026-09-28",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 1,
+            "near_oi": 26214000.0,
+            "next_oi": 122133500.0,
+            "near_settle": 1200.6,
+            "next_settle": 1206.6,
+            "roll_pct": 82.32932809787829,
+            "spread": 6.0
+          },
+          "at_offset": {
+            "date": "2026-09-24",
+            "near_expiry": "2026-09-29",
+            "next_expiry": "2026-10-27",
+            "dte": 5,
+            "near_oi": 83399000.0,
+            "next_oi": 63663000.0,
+            "near_settle": 1223.4,
+            "next_settle": 1229.7,
+            "roll_pct": 43.28990493805334,
+            "spread": 6.2999999999999545
+          }
+        },
+        {
+          "expiry": "2026-08-25",
+          "final": {
+            "date": "2026-08-24",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 1,
+            "near_oi": 23253500.0,
+            "next_oi": 107967500.0,
+            "near_settle": 1304.4,
+            "next_settle": 1312.2,
+            "roll_pct": 82.27913215110387,
+            "spread": 7.7999999999999545
+          },
+          "at_offset": {
+            "date": "2026-08-20",
+            "near_expiry": "2026-08-25",
+            "next_expiry": "2026-09-29",
+            "dte": 5,
+            "near_oi": 73917000.0,
+            "next_oi": 56196500.0,
+            "near_settle": 1312.5,
+            "next_settle": 1320.5,
+            "roll_pct": 43.19036840911973,
+            "spread": 8.0
+          }
+        }
+      ],
+      "avg": {
+        "final_avg": 81.91464140585882,
+        "final_n": 4,
+        "offset_avg": 45.72898702675272,
+        "offset_n": 4
+      }
+    }
+  },
+  "positioning": {
+    "cur_date": "2026-12-23",
+    "ref_date": "2026-12-16",
+    "rows": {
+      "Client": {
+        "net": 119389,
+        "net_chg": 18706,
+        "pcr": 0.85,
+        "pcr_chg": 0.11
+      },
+      "DII": {
+        "net": 7324,
+        "net_chg": -7318,
+        "pcr": 5.3,
+        "pcr_chg": 1.17
+      },
+      "FII": {
+        "net": -106586,
+        "net_chg": -10833,
+        "pcr": 1.01,
+        "pcr_chg": 0.02
+      },
+      "Pro": {
+        "net": -20127,
+        "net_chg": -555,
+        "pcr": 0.89,
+        "pcr_chg": 0.09
+      }
+    }
+  },
+  "vix": {
+    "last": 13.619999885559082,
+    "chg": -1.3500003814697266,
+    "week_min": 13.390000343322754,
+    "week_max": 14.579999923706055,
+    "rank": 46.42857142857143
+  },
+  "term_structure": {
+    "NIFTY": [
+      [
+        "2026-12-29",
+        10.15
+      ],
+      [
+        "2027-01-05",
+        11.29
+      ]
+    ],
+    "BANKNIFTY": [
+      [
+        "2026-12-29",
+        13.07
+      ],
+      [
+        "2027-01-25",
+        14.84
+      ]
+    ],
+    "FINNIFTY": [
+      [
+        "2026-12-29",
+        13.25
+      ],
+      [
+        "2027-01-25",
+        17.47
+      ]
+    ],
+    "MIDCPNIFTY": [
+      [
+        "2026-12-29",
+        12.32
+      ],
+      [
+        "2027-01-25",
+        17.63
+      ]
+    ],
+    "HDFCBANK": [
+      [
+        "2026-12-29",
+        15.3
+      ],
+      [
+        "2027-01-25",
+        21.32
+      ]
+    ],
+    "RELIANCE": [
+      [
+        "2026-12-29",
+        14.75
+      ],
+      [
+        "2027-01-25",
+        21.55
+      ]
+    ]
+  },
+  "headline": "Monthly rollover into 2026-12-29 - 5 calendar days left; NIFTY roll 25% (5s 10%); 4-cycle avg at T-5: 30%",
+  "text": "NSE MONTHLY ROLLOVER SPECIAL - 2026-12-24\nHeadline: Monthly rollover into 2026-12-29 - 5 calendar days left; NIFTY roll 25% (5s 10%); 4-cycle avg at T-5: 30%\n\nCURRENT STATE (data 2026-12-23, expiry 2026-12-29)\n  NIFTY       roll 25% (5s 10%) | spread +165.0pts (+0.65%) | 5s nearOI -1,270,945, nextOI +2,228,525 | roll-in accelerating; positions carried to next month; carry premium narrowed\n  BANKNIFTY   roll 28% (5s 11%) | spread +453.4pts (+0.72%) | 5s nearOI -397,980, nextOI +297,090 | roll-in accelerating; positions carried to next month; carry premium widened\n  FINNIFTY    roll 4% (5s 0%) | spread +132.3pts (+0.47%) | 5s nearOI -1,320, nextOI +540 | roll-in accelerating; positions carried to next month; next-month OI thin (spread unreliable)\n  MIDCPNIFTY  roll 30% (5s 5%) | spread +27.2pts (+0.19%) | 5s nearOI -264,000, nextOI +553,680 | roll-in accelerating; positions carried to next month; carry premium narrowed\n  HDFCBANK    roll 50% (5s 5%) | spread +6.0pts (+0.69%) | 5s nearOI -102,900,850, nextOI +107,015,250 | roll-in accelerating; positions carried to next month\n  RELIANCE    roll 51% (5s 32%) | spread +8.6pts (+0.70%) | 5s nearOI -43,399,000, nextOI +38,859,500 | roll-in accelerating; positions carried to next month\n\nROLL TRAJECTORY (roll %, last sessions)\n  session           NIFTY  BANKNIFTY   FINNIFTY  MIDCPNIFT   HDFCBANK   RELIANCE\n  2026-12-14          10%        10%          -         4%         4%        31%\n  2026-12-15          10%        10%          -         5%         4%        31%\n  2026-12-16          10%        11%          -         5%         5%        32%\n  2026-12-17          11%        12%          -         5%         5%        34%\n  2026-12-18          11%        12%          -         5%         7%        35%\n  2026-12-21          13%        14%         0%         6%        11%        38%\n  2026-12-22          17%        19%         3%        12%        22%        41%\n  2026-12-23          25%        28%         4%        30%        50%        51%\n\nROLL HISTORY (final % | at T-5d %)\n  cycle              NIFTY   BANKNIFTY    FINNIFTY  MIDCPNIFTY    HDFCBANK    RELIANCE\n  2026-11-23         53|23       54|23        14|4       68|30       83|43       81|54\n  2026-10-27         60|30       66|25        47|9       69|32       83|46       82|43\n  2026-09-29         60|37       64|33        25|6       67|33       82|49       82|43\n  2026-08-25         62|32       63|19        15|5       73|24       83|50       82|43\n  AVE                59|30       62|25        25|6       69|30       83|47       82|46\n    (AVE = average of available completed cycles for that symbol)\n\nPOSITIONING (5s): FII net -106586 (-10,833); Client net 119389 (+18,706)\nVOL: India VIX 13.62 (-1.35), rank 46\n  NIFTY term: 2026-12-29:10.15 -> 2027-01-05:11.29\n  BANKNIFTY term: 2026-12-29:13.07 -> 2027-01-25:14.84\n  FINNIFTY term: 2026-12-29:13.25 -> 2027-01-25:17.47\n  MIDCPNIFTY term: 2026-12-29:12.32 -> 2027-01-25:17.63\n  HDFCBANK term: 2026-12-29:15.30 -> 2027-01-25:21.32\n  RELIANCE term: 2026-12-29:14.75 -> 2027-01-25:21.55\n\nFull page: https://posu303-tech.github.io/nse-deriv-monitor/rollover.html"
+}
