@@ -27,3 +27,4 @@
     iv_rv_gap: NIFTY ATM IV 10.54% vs realized vol (21d) 15.85% - -5.31 vol pts, options cheap vs realized (long-vol setup)
 2026-12-24T01:42:03+05:30 fired=['iv_rv_gap'] delivered=['github-issue']
     iv_rv_gap: NIFTY ATM IV 10.15% vs realized vol (21d) 15.39% - -5.24 vol pts, options cheap vs realized (long-vol setup)
+2026-12-25T01:44:51+05:30 weekly-digest fired delivered=['github-issue']
