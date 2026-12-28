@@ -1,90 +1,91 @@
 [1/4] Participant-wise OI (NSE archives)...
-      -> 0 new file(s) stored
+    participant OI 2026-12-28: OK
+      -> 1 new file(s) stored
 [2/4] FII/DII cash flows...
     cash flow: 2 rows
 [3/4] Option chain snapshots...
-    bhavcopy 20261224: 43279 rows
+    bhavcopy 20261228: 43524 rows
     NIFTY: live chain unavailable (throttled); using bhavcopy
-    NIFTY (bhavcopy 2026-12-24): spot=25280.4, ATM IV=9.44, PCR=0.643
-    BANKNIFTY (bhavcopy 2026-12-24): spot=62977.1, ATM IV=11.30, PCR=0.844
-    FINNIFTY (bhavcopy 2026-12-24): spot=28273.3, ATM IV=11.38, PCR=0.772
-    MIDCPNIFTY (bhavcopy 2026-12-24): spot=14183.0, ATM IV=10.69, PCR=0.648
-    HDFCBANK (bhavcopy 2026-12-24): spot=859.8, ATM IV=13.73, PCR=0.588
-    RELIANCE (bhavcopy 2026-12-24): spot=1228.8, ATM IV=13.49, PCR=0.442
+    NIFTY (bhavcopy 2026-12-28): spot=25390.7, ATM IV=13.36, PCR=0.931
+    BANKNIFTY (bhavcopy 2026-12-28): spot=63391.8, ATM IV=17.19, PCR=1.141
+    FINNIFTY (bhavcopy 2026-12-28): spot=28386.0, ATM IV=16.11, PCR=0.948
+    MIDCPNIFTY (bhavcopy 2026-12-28): spot=14241.4, ATM IV=16.24, PCR=0.727
+    HDFCBANK (bhavcopy 2026-12-28): spot=857.6, ATM IV=20.17, PCR=0.607
+    RELIANCE (bhavcopy 2026-12-28): spot=1230.4, ATM IV=20.41, PCR=0.441
 [4/4] Vol context (India VIX / realized vol caches)...
 
 ==========================================================================
-  NSE DERIVATIVES MONITOR  |  26-Dec-2026 01:37 IST
+  NSE DERIVATIVES MONITOR  |  29-Dec-2026 05:27 IST
 ==========================================================================
 
 WHAT CHANGED (since previous session)
-  > FII adding shorts slightly; VIX rank -5; NIFTY walls moved; PCR -0.19; BANKNIFTY walls moved; PCR +0.00
-  - FII index futures net -111,257 (-4,671 d/d, -13,064 w/w) - adding shorts / hedging more
-  - Cash market: FII net -1,855.2 cr (prev +14.3 cr); DII net +2,211.2 cr
+  > FII adding shorts slightly; VIX rank -5; NIFTY walls held; PCR +0.29; BANKNIFTY walls held; PCR +0.30
+  - FII index futures net -116,003 (-4,746 d/d, -21,058 w/w) - adding shorts / hedging more
+  - Cash market: FII net +1,297.9 cr (prev -1,855.2 cr); DII net -441.9 cr
   - India VIX 12.66 (-0.41), 1y rank 31 (-5 pts)
-  - NIFTY (2026-12-23 -> 2026-12-24): spot -1.0%; IV 9.44% (-0.71 pts); PCR 0.64 (-0.19); put wall 25,500->25,000
-  - BANKNIFTY (2026-12-23 -> 2026-12-24): spot -0.0%; IV 11.30% (-1.77 pts); PCR 0.84 (+0.00); put wall 60,000->63,000
-  - FINNIFTY (2026-12-23 -> 2026-12-24): spot -0.4%; IV 11.38% (-1.87 pts); PCR 0.77 (+0.03); walls unchanged
-  - MIDCPNIFTY (2026-12-23 -> 2026-12-24): spot -0.8%; IV 10.69% (-1.63 pts); PCR 0.65 (-0.00); call wall 15,000->14,500
-  - HDFCBANK (2026-12-23 -> 2026-12-24): spot -0.6%; IV 13.73% (-1.57 pts); PCR 0.59 (-0.05); put wall 850->800
-  - RELIANCE (2026-12-23 -> 2026-12-24): spot -0.5%; IV 13.49% (-1.26 pts); PCR 0.44 (+0.00); walls unchanged
+  - NIFTY (2026-12-24 -> 2026-12-28): spot +0.4%; IV 13.36% (+3.92 pts); PCR 0.93 (+0.29); walls unchanged
+  - BANKNIFTY (2026-12-24 -> 2026-12-28): spot +0.7%; IV 17.19% (+5.89 pts); PCR 1.14 (+0.30); walls unchanged
+  - FINNIFTY (2026-12-24 -> 2026-12-28): spot +0.4%; IV 16.11% (+4.73 pts); PCR 0.95 (+0.18); walls unchanged
+  - MIDCPNIFTY (2026-12-24 -> 2026-12-28): spot +0.4%; IV 16.24% (+5.55 pts); PCR 0.73 (+0.08); walls unchanged
+  - HDFCBANK (2026-12-24 -> 2026-12-28): spot -0.3%; IV 20.17% (+6.44 pts); PCR 0.61 (+0.02); put wall 800->880
+  - RELIANCE (2026-12-24 -> 2026-12-28): spot +0.1%; IV 20.41% (+6.92 pts); PCR 0.44 (-0.00); put wall 1,400->1,350
   - NIFTY realized vol 21d 12.29% (-1.30)
 --------------------------------------------------------------------------
 
-L1 POSITIONING - participant OI (2026-12-24 vs 2026-12-17)
+L1 POSITIONING - participant OI (2026-12-28 vs 2026-12-18)
   Participant     Fut L     Fut S        Net   d vs ref     L/S  Opt PCR
-  Client      189079     67198     121881  +16,396ct   73.8%     0.72
-  DII          41099     27557      13542   -2,454ct   59.9%     4.57
-  FII          49073    160330    -111257  -13,064ct   23.4%     0.92
-  Pro          34061     58227     -24166     -878ct   36.9%     0.76
+  Client      186956     66572     120384  +21,746ct   73.7%     0.93
+  DII          41666     27557      14109   -2,889ct   60.2%     4.33
+  FII          52097    168100    -116003  -21,058ct   23.7%     1.06
+  Pro          42290     60780     -18490   +2,201ct   41.0%     0.96
     (FII net short futures ~ hedging flows; PCR > 1 = put-heavy positioning)
 
   FII / DII CASH MARKET (Rs crore)
+    2026-12-28:  FII +1,297.9   DII -441.9
     2026-12-24:  FII -1,855.2   DII +2,211.2
     2026-12-23:  FII +14.3   DII +160.5
-    2026-12-22:  FII -2,534.3   DII +3,331.4
 
 L2 VOL / L3 MICROSTRUCTURE - NIFTY
-    snapshot 2026-12-24  [bhavcopy (EOD)]  spot 25,280.40  basis +29.4 (fut 29-Dec)
-    ATM IV 9.44%  (prev 10.15% on 2026-12-23)
-    Skew (5% OTM put-call) 0.03   PCR 0.64   walls: call 26,000 / put 25,000   max pain 25,400
-    Term structure ATM IV: 29-Dec: 9.44   05-Jan: 11.29   12-Jan: 11.91
-    IV rank (local history, 48 sessions): 0th percentile
+    snapshot 2026-12-28  [bhavcopy (EOD)]  spot 25,390.65  basis -21.9 (fut 29-Dec)
+    ATM IV 13.36%  (prev 9.44% on 2026-12-24)
+    Skew (5% OTM put-call) 3.85   PCR 0.93   walls: call 26,000 / put 25,000   max pain 25,350
+    Term structure ATM IV: 29-Dec: 13.36   05-Jan: 11.61   12-Jan: 11.90
+    IV rank (local history, 49 sessions): 37th percentile
 
 L2 VOL / L3 MICROSTRUCTURE - BANKNIFTY
-    snapshot 2026-12-24  [bhavcopy (EOD)]  spot 62,977.10  basis +12.9 (fut 29-Dec)
-    ATM IV 11.30%  (prev 13.07% on 2026-12-23)
-    Skew (5% OTM put-call) 1.92   PCR 0.84   walls: call 65,000 / put 63,000   max pain 63,000
-    Term structure ATM IV: 29-Dec: 11.30   25-Jan: 14.61   23-Feb: 17.22
-    IV rank (local history, 48 sessions): 0th percentile
+    snapshot 2026-12-28  [bhavcopy (EOD)]  spot 63,391.75  basis -60.8 (fut 29-Dec)
+    ATM IV 17.19%  (prev 11.30% on 2026-12-24)
+    Skew (5% OTM put-call) 3.81   PCR 1.14   walls: call 65,000 / put 63,000   max pain 63,200
+    Term structure ATM IV: 29-Dec: 17.19   25-Jan: 15.06   23-Feb: 17.20
+    IV rank (local history, 49 sessions): 84th percentile
 
 L2 VOL / L3 MICROSTRUCTURE - FINNIFTY
-    snapshot 2026-12-24  [bhavcopy (EOD)]  spot 28,273.35  basis +32.0 (fut 29-Dec)
-    ATM IV 11.38%  (prev 13.25% on 2026-12-23)
-    Skew (5% OTM put-call) -1.33   PCR 0.77   walls: call 29,000 / put 27,000   max pain 28,500
-    Term structure ATM IV: 29-Dec: 11.38   25-Jan: 17.45   23-Feb: 17.44
-    IV rank (local history, 48 sessions): 0th percentile
+    snapshot 2026-12-28  [bhavcopy (EOD)]  spot 28,386.05  basis +5.7 (fut 29-Dec)
+    ATM IV 16.11%  (prev 11.38% on 2026-12-24)
+    Skew (5% OTM put-call) -8.46   PCR 0.95   walls: call 29,000 / put 27,000   max pain 28,500
+    Term structure ATM IV: 29-Dec: 16.11   25-Jan: 17.67   23-Feb: 17.40
+    IV rank (local history, 49 sessions): 31th percentile
 
 L2 VOL / L3 MICROSTRUCTURE - MIDCPNIFTY
-    snapshot 2026-12-24  [bhavcopy (EOD)]  spot 14,182.95  basis +28.5 (fut 29-Dec)
-    ATM IV 10.69%  (prev 12.32% on 2026-12-23)
-    Skew (5% OTM put-call) 1.95   PCR 0.65   walls: call 14,500 / put 14,000   max pain 14,300
-    Term structure ATM IV: 29-Dec: 10.69   25-Jan: 17.57   23-Feb: 17.56
-    IV rank (local history, 48 sessions): 0th percentile
+    snapshot 2026-12-28  [bhavcopy (EOD)]  spot 14,241.40  basis -16.6 (fut 29-Dec)
+    ATM IV 16.24%  (prev 10.69% on 2026-12-24)
+    Skew (5% OTM put-call) 1.31   PCR 0.73   walls: call 14,500 / put 14,000   max pain 14,275
+    Term structure ATM IV: 29-Dec: 16.24   25-Jan: 15.35   23-Feb: 17.55
+    IV rank (local history, 49 sessions): 14th percentile
 
 L2 VOL / L3 MICROSTRUCTURE - HDFCBANK
-    snapshot 2026-12-24  [bhavcopy (EOD)]  spot 859.81  basis -1.6 (fut 29-Dec)
-    ATM IV 13.73%  (prev 15.30% on 2026-12-23)
-    Skew (5% OTM put-call) 3.50   PCR 0.59   walls: call 880 / put 800   max pain 850
-    Term structure ATM IV: 29-Dec: 13.73   25-Jan: 21.27   23-Feb: 22.34
-    IV rank (local history, 48 sessions): 0th percentile
+    snapshot 2026-12-28  [bhavcopy (EOD)]  spot 857.57  basis +2.0 (fut 29-Dec)
+    ATM IV 20.17%  (prev 13.73% on 2026-12-24)
+    Skew (5% OTM put-call) 14.02   PCR 0.61   walls: call 880 / put 880   max pain 850
+    Term structure ATM IV: 29-Dec: 20.17   25-Jan: 21.62   23-Feb: 21.01
+    IV rank (local history, 49 sessions): 37th percentile
 
 L2 VOL / L3 MICROSTRUCTURE - RELIANCE
-    snapshot 2026-12-24  [bhavcopy (EOD)]  spot 1,228.79  basis -1.8 (fut 29-Dec)
-    ATM IV 13.49%  (prev 14.75% on 2026-12-23)
-    Skew (5% OTM put-call) -0.13   PCR 0.44   walls: call 1,350 / put 1,400   max pain 1,300
-    Term structure ATM IV: 29-Dec: 13.49   25-Jan: 20.88   23-Feb: 23.54
-    IV rank (local history, 48 sessions): 0th percentile
+    snapshot 2026-12-28  [bhavcopy (EOD)]  spot 1,230.40  basis -1.3 (fut 29-Dec)
+    ATM IV 20.41%  (prev 13.49% on 2026-12-24)
+    Skew (5% OTM put-call) -6.05   PCR 0.44   walls: call 1,350 / put 1,350   max pain 1,300
+    Term structure ATM IV: 29-Dec: 20.41   25-Jan: 22.07   23-Feb: 23.10
+    IV rank (local history, 49 sessions): 22th percentile
 
   VOL CONTEXT
     India VIX 12.66  1y rank 31  1y range 9.15 - 27.89
@@ -95,23 +96,22 @@ L2 VOL / L3 MICROSTRUCTURE - RELIANCE
   -> L3 microstructure (walls, PCR, max pain). Data: NSE public sources.
 --------------------------------------------------------------------------
 
-Saved: /home/runner/work/nse-deriv-monitor/nse-deriv-monitor/output/monitor_20261226_0137.json
-Saved: /home/runner/work/nse-deriv-monitor/nse-deriv-monitor/output/monitor_20261226_0137.html
-weekly digest: not Friday in IST (Saturday) - skipping (use --force to generate)
-NSE MONTHLY ROLLOVER SPECIAL - 2026-12-26
-Headline: Monthly rollover into 2026-12-29 - 3 calendar days left; NIFTY roll 41% (5s 11%); 4-cycle avg at T-3: 46%
+Saved: /home/runner/work/nse-deriv-monitor/nse-deriv-monitor/output/monitor_20261229_0527.json
+Saved: /home/runner/work/nse-deriv-monitor/nse-deriv-monitor/output/monitor_20261229_0527.html
+weekly digest: not Friday in IST (Tuesday) - skipping (use --force to generate)
+NSE MONTHLY ROLLOVER SPECIAL - 2026-12-29
+Headline: Monthly rollover into 2026-12-29 - 0 calendar days left; NIFTY roll 57% (5s 11%); 4-cycle avg at T-0: 73%
 
-CURRENT STATE (data 2026-12-24, expiry 2026-12-29)
-  NIFTY       roll 41% (5s 11%) | spread +134.5pts (+0.53%) | 5s nearOI -3,496,025, nextOI +4,398,355 | roll-in accelerating; positions carried to next month; carry premium narrowed
-  BANKNIFTY   roll 39% (5s 12%) | spread +430.0pts (+0.68%) | 5s nearOI -526,320, nextOI +496,290 | roll-in accelerating; positions carried to next month; carry premium widened
-  FINNIFTY    roll 7% (5s 0%) | spread +95.6pts (+0.34%) | 5s nearOI -1,500, nextOI +1,080 | roll-in accelerating; positions carried to next month; next-month OI thin (spread unreliable)
-  MIDCPNIFTY  roll 57% (5s 5%) | spread +5.4pts (+0.04%) | 5s nearOI -900,840, nextOI +1,206,120 | roll-in accelerating; positions carried to next month; carry premium narrowed
-  HDFCBANK    roll 68% (5s 5%) | spread +5.3pts (+0.62%) | 5s nearOI -147,542,850, nextOI +150,480,000 | roll-in accelerating; positions carried to next month
-  RELIANCE    roll 67% (5s 34%) | spread +8.2pts (+0.67%) | 5s nearOI -75,100,500, nextOI +68,136,000 | roll-in accelerating; positions carried to next month
+CURRENT STATE (data 2026-12-28, expiry 2026-12-29)
+  NIFTY       roll 57% (5s 11%) | spread +157.6pts (+0.62%) | 5s nearOI -5,644,470, nextOI +6,854,380 | roll-in accelerating; positions carried to next month; carry premium narrowed
+  BANKNIFTY   roll 53% (5s 12%) | spread +442.0pts (+0.70%) | 5s nearOI -641,490, nextOI +808,230 | roll-in accelerating; positions carried to next month; carry premium widened
+  FINNIFTY    roll 31% (5s 0%) | spread -48.0pts (-0.17%) | 5s nearOI -3,600, nextOI +5,340 | roll-in accelerating; positions carried to next month; carry premium narrowed
+  MIDCPNIFTY  roll 67% (5s 5%) | spread +18.0pts (+0.13%) | 5s nearOI -1,069,920, nextOI +1,547,520 | roll-in accelerating; positions carried to next month; carry premium narrowed
+  HDFCBANK    roll 85% (5s 7%) | spread +4.9pts (+0.57%) | 5s nearOI -183,914,250, nextOI +186,112,500 | roll-in accelerating; positions carried to next month
+  RELIANCE    roll 84% (5s 35%) | spread +7.2pts (+0.59%) | 5s nearOI -110,039,000, nextOI +102,669,500 | roll-in accelerating; positions carried to next month
 
 ROLL TRAJECTORY (roll %, last sessions)
   session           NIFTY  BANKNIFTY   FINNIFTY  MIDCPNIFT   HDFCBANK   RELIANCE
-  2026-12-15          10%        10%          -         5%         4%        31%
   2026-12-16          10%        11%          -         5%         5%        32%
   2026-12-17          11%        12%          -         5%         5%        34%
   2026-12-18          11%        12%          -         5%         7%        35%
@@ -119,32 +119,35 @@ ROLL TRAJECTORY (roll %, last sessions)
   2026-12-22          17%        19%         3%        12%        22%        41%
   2026-12-23          25%        28%         4%        30%        50%        51%
   2026-12-24          41%        39%         7%        57%        68%        67%
+  2026-12-28          57%        53%        31%        67%        85%        84%
 
-ROLL HISTORY (final % | at T-3d %)
+ROLL HISTORY (final % | at T-0d %)
   cycle              NIFTY   BANKNIFTY    FINNIFTY  MIDCPNIFTY    HDFCBANK    RELIANCE
-  2026-11-23         53|53       54|54       14|14       68|68       83|83       81|81
-  2026-10-27         60|43       66|46       47|16       69|61       83|67       82|62
-  2026-09-29         60|47       64|51       25|13       67|52       82|67       82|61
-  2026-08-25         62|42       63|40        15|7       73|51       83|67       82|63
-  AVE                59|46       62|48       25|12       69|58       83|71       82|67
+  2026-11-23         53|74       54|68       14|37       68|80       83|86       81|86
+  2026-10-27         60|71       66|83       47|85       69|80       83|93       82|95
+  2026-09-29         60|72       64|78       25|75       67|83       82|93       82|93
+  2026-08-25         62|76       63|78       15|62       73|84       83|94       82|94
+  AVE                59|73       62|77       25|65       69|82       83|92       82|92
     (AVE = average of available completed cycles for that symbol)
 
-POSITIONING (5s): FII net -111257 (-13,064); Client net 121881 (+16,396)
+POSITIONING (5s): FII net -116003 (-21,058); Client net 120384 (+21,746)
 VOL: India VIX 12.66 (-1.50), rank 31
-  NIFTY term: 2026-12-29:9.44 -> 2027-01-05:11.29
-  BANKNIFTY term: 2026-12-29:11.30 -> 2027-01-25:14.61
-  FINNIFTY term: 2026-12-29:11.38 -> 2027-01-25:17.45
-  MIDCPNIFTY term: 2026-12-29:10.69 -> 2027-01-25:17.57
-  HDFCBANK term: 2026-12-29:13.73 -> 2027-01-25:21.27
-  RELIANCE term: 2026-12-29:13.49 -> 2027-01-25:20.88
+  NIFTY term: 2026-12-29:13.36 -> 2027-01-05:11.61
+  BANKNIFTY term: 2026-12-29:17.19 -> 2027-01-25:15.06
+  FINNIFTY term: 2026-12-29:16.11 -> 2027-01-25:17.67
+  MIDCPNIFTY term: 2026-12-29:16.24 -> 2027-01-25:15.35
+  HDFCBANK term: 2026-12-29:20.17 -> 2027-01-25:21.62
+  RELIANCE term: 2026-12-29:20.41 -> 2027-01-25:22.07
 
 Full page: https://posu303-tech.github.io/nse-deriv-monitor/rollover.html
 
-Saved: /home/runner/work/nse-deriv-monitor/nse-deriv-monitor/output/rollover_20261226.html
-trends.html written: 3 panels, 850 date points, 59 KB
-  archive: 11 weekly digests, 18 rollover specials
-  - positioning: 295 points, 4 series
-  - options_pcr: 295 points, 4 series
-  - volatility: 260 points, 8 series
-evaluating: monitor_20261226_0137.json
+Saved: /home/runner/work/nse-deriv-monitor/nse-deriv-monitor/output/rollover_20261229.html
+  github issue: created https://api.github.com/repos/posu303-tech/nse-deriv-monitor/issues/26
+  delivery (final): ['github-issue']
+trends.html written: 3 panels, 853 date points, 59 KB
+  archive: 11 weekly digests, 19 rollover specials
+  - positioning: 296 points, 4 series
+  - options_pcr: 296 points, 4 series
+  - volatility: 261 points, 8 series
+evaluating: monitor_20261229_0527.json
 no alerts fired
