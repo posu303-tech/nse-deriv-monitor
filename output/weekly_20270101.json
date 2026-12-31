@@ -1,0 +1,238 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T02:33:19+05:30",
+  "week_span": {
+    "from": "2026-12-23",
+    "to": "2026-12-31"
+  },
+  "participant": {
+    "cur_date": "2026-12-31",
+    "ref_date": "2026-12-23",
+    "rows": {
+      "Client": {
+        "net": 115340,
+        "net_chg": -4049,
+        "pcr": 0.86,
+        "pcr_chg": 0.01
+      },
+      "DII": {
+        "net": 10751,
+        "net_chg": 3427,
+        "pcr": 5.15,
+        "pcr_chg": -0.15
+      },
+      "FII": {
+        "net": -99489,
+        "net_chg": 7097,
+        "pcr": 0.99,
+        "pcr_chg": -0.02
+      },
+      "Pro": {
+        "net": -26602,
+        "net_chg": -6475,
+        "pcr": 0.86,
+        "pcr_chg": -0.03
+      }
+    }
+  },
+  "cash": {
+    "dates": [
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "totals": {
+      "DII": 3437.14,
+      "FII/FPI": 5297.35
+    }
+  },
+  "vix": {
+    "last": 13.390000343322754,
+    "chg": 0.010000228881835938,
+    "week_min": 12.65999984741211,
+    "week_max": 13.390000343322754,
+    "rank": 41.269841269841265
+  },
+  "symbols": {
+    "NIFTY": {
+      "date": "2026-12-31",
+      "spot": 25309.9,
+      "atm_iv": 11.18,
+      "pcr": 0.766,
+      "ref_date": "2026-12-23",
+      "spot_chg_pct": -0.8465877928386711,
+      "iv_chg": 1.0299999999999994,
+      "pcr_chg": -0.06699999999999995
+    },
+    "BANKNIFTY": {
+      "date": "2026-12-31",
+      "spot": 62959.55,
+      "atm_iv": 14.97,
+      "pcr": 0.886,
+      "ref_date": "2026-12-23",
+      "spot_chg_pct": -0.04913439328152469,
+      "iv_chg": 1.9000000000000004,
+      "pcr_chg": 0.04300000000000004
+    },
+    "FINNIFTY": {
+      "date": "2026-12-31",
+      "spot": 28216.0,
+      "atm_iv": 16.19,
+      "pcr": 0.847,
+      "ref_date": "2026-12-23",
+      "spot_chg_pct": -0.5734924899792992,
+      "iv_chg": 2.9400000000000013,
+      "pcr_chg": 0.09999999999999998
+    },
+    "MIDCPNIFTY": {
+      "date": "2026-12-31",
+      "spot": 14185.9,
+      "atm_iv": 15.31,
+      "pcr": 0.968,
+      "ref_date": "2026-12-23",
+      "spot_chg_pct": -0.801370581448202,
+      "iv_chg": 2.99,
+      "pcr_chg": 0.31899999999999995
+    },
+    "HDFCBANK": {
+      "date": "2026-12-31",
+      "spot": 847.88,
+      "atm_iv": 21.57,
+      "pcr": 0.609,
+      "ref_date": "2026-12-23",
+      "spot_chg_pct": -1.9791907514450924,
+      "iv_chg": 6.27,
+      "pcr_chg": -0.031000000000000028
+    },
+    "RELIANCE": {
+      "date": "2026-12-31",
+      "spot": 1230.98,
+      "atm_iv": 21.73,
+      "pcr": 0.647,
+      "ref_date": "2026-12-23",
+      "spot_chg_pct": -0.32308477128999424,
+      "iv_chg": 6.98,
+      "pcr_chg": 0.20500000000000002
+    }
+  },
+  "rollover": {
+    "NIFTY": {
+      "date": "2026-12-31",
+      "near_expiry": "2027-01-25",
+      "next_expiry": "2027-02-23",
+      "days_to_expiry": 25,
+      "near_oi": 12185420.0,
+      "next_oi": 810745.0,
+      "near_settle": 25369.0,
+      "next_settle": 25507.5,
+      "roll_pct": 6.238340310391566,
+      "spread": 138.5,
+      "spread_pct": 0.5459418975915487,
+      "near_oi_chg": 8534045.0,
+      "next_oi_chg": 344565.0,
+      "roll_pct_prev": 11.321767408085623,
+      "spread_prev": 170.09999999999854,
+      "thin_next": false,
+      "note": "roll-in slowing; carry premium narrowed"
+    },
+    "BANKNIFTY": {
+      "date": "2026-12-31",
+      "near_expiry": "2027-01-25",
+      "next_expiry": "2027-02-23",
+      "days_to_expiry": 25,
+      "near_oi": 1382520.0,
+      "next_oi": 97530.0,
+      "near_settle": 63146.0,
+      "next_settle": 63528.0,
+      "roll_pct": 6.589642241816154,
+      "spread": 382.0,
+      "spread_pct": 0.6049472650682546,
+      "near_oi_chg": 871320.0,
+      "next_oi_chg": 20970.0,
+      "roll_pct_prev": 13.025724785626785,
+      "spread_prev": 401.79999999999563,
+      "thin_next": false,
+      "note": "roll-in slowing; carry premium narrowed"
+    },
+    "FINNIFTY": {
+      "date": "2026-12-31",
+      "near_expiry": "2027-01-25",
+      "next_expiry": "2027-02-23",
+      "days_to_expiry": 25,
+      "near_oi": 10860.0,
+      "next_oi": 60.0,
+      "near_settle": 28295.2,
+      "next_settle": 28478.12,
+      "roll_pct": 0.5494505494505495,
+      "spread": 182.91999999999825,
+      "spread_pct": 0.6464700726624949,
+      "near_oi_chg": 10320.0,
+      "next_oi_chg": 60.0,
+      "roll_pct_prev": 0.0,
+      "spread_prev": 142.04999999999927,
+      "thin_next": true,
+      "note": "next-month OI thin (spread unreliable)"
+    },
+    "MIDCPNIFTY": {
+      "date": "2026-12-31",
+      "near_expiry": "2027-01-25",
+      "next_expiry": "2027-02-23",
+      "days_to_expiry": 25,
+      "near_oi": 1991640.0,
+      "next_oi": 48360.0,
+      "near_settle": 14226.45,
+      "next_settle": 14284.55,
+      "roll_pct": 2.3705882352941177,
+      "spread": 58.099999999998545,
+      "spread_pct": 0.40839422343591364,
+      "near_oi_chg": 1353120.0,
+      "next_oi_chg": 28320.0,
+      "roll_pct_prev": 3.043002915451895,
+      "spread_prev": 70.20000000000073,
+      "thin_next": false,
+      "note": "carry premium narrowed"
+    },
+    "HDFCBANK": {
+      "date": "2026-12-31",
+      "near_expiry": "2027-01-25",
+      "next_expiry": "2027-02-23",
+      "days_to_expiry": 25,
+      "near_oi": 230256750.0,
+      "next_oi": 4419000.0,
+      "near_settle": 849.15,
+      "next_settle": 853.95,
+      "roll_pct": 1.8830237039830489,
+      "spread": 4.800000000000068,
+      "spread_pct": 0.5652711535064556,
+      "near_oi_chg": 112564500.0,
+      "next_oi_chg": 2742000.0,
+      "roll_pct_prev": 1.4048844237523483,
+      "spread_prev": 5.899999999999977,
+      "thin_next": true,
+      "note": "next-month OI thin (spread unreliable)"
+    },
+    "RELIANCE": {
+      "date": "2026-12-31",
+      "near_expiry": "2027-01-25",
+      "next_expiry": "2027-02-23",
+      "days_to_expiry": 25,
+      "near_oi": 197812500.0,
+      "next_oi": 28992000.0,
+      "near_settle": 1232.4,
+      "next_settle": 1239.5,
+      "roll_pct": 12.782815155783947,
+      "spread": 7.099999999999909,
+      "spread_pct": 0.5761116520610118,
+      "near_oi_chg": 87273500.0,
+      "next_oi_chg": 2185000.0,
+      "roll_pct_prev": 19.517860003203587,
+      "spread_prev": 8.400000000000091,
+      "thin_next": false,
+      "note": "roll-in slowing"
+    }
+  },
+  "headline": "FII covering; VIX 13.39 (+0.01); NIFTY roll 6% (prev 11%); BANKNIFTY roll 7% (prev 13%)",
+  "text": "NSE WEEKLY DIGEST - 2027-01-01\nHeadline: FII covering; VIX 13.39 (+0.01); NIFTY roll 6% (prev 11%); BANKNIFTY roll 7% (prev 13%)\n\nPOSITIONING (5 sessions: 2026-12-23 -> 2026-12-31)\n  Client  net     115340 (-4,049)   PCR 0.86 (+0.01)\n  DII     net      10751 (+3,427)   PCR 5.15 (-0.15)\n  FII     net     -99489 (+7,097)   PCR 0.99 (-0.02)\n  Pro     net     -26602 (-6,475)   PCR 0.86 (-0.03)\n\nCASH (cumulative, 5 sessions): FII +5,297.4 cr | DII +3,437.1 cr\n\nVOLATILITY: India VIX 13.39 (+0.01), week range 12.66-13.39, 1y rank 41\n  NIFTY       IV 11.18% (+1.03) | PCR 0.77 (-0.07) | spot -0.8%\n  BANKNIFTY   IV 14.97% (+1.90) | PCR 0.89 (+0.04) | spot -0.0%\n  FINNIFTY    IV 16.19% (+2.94) | PCR 0.85 (+0.10) | spot -0.6%\n  MIDCPNIFTY  IV 15.31% (+2.99) | PCR 0.97 (+0.32) | spot -0.8%\n  HDFCBANK    IV 21.57% (+6.27) | PCR 0.61 (-0.03) | spot -2.0%\n  RELIANCE    IV 21.73% (+6.98) | PCR 0.65 (+0.21) | spot -0.3%\n\nROLLOVER (futures, near -> next month)\n  NIFTY       2027-01-25 in 25d | roll 6% (prev 11%) | spread +138.5pts (+0.55%) | roll-in slowing; carry premium narrowed\n  BANKNIFTY   2027-01-25 in 25d | roll 7% (prev 13%) | spread +382.0pts (+0.60%) | roll-in slowing; carry premium narrowed\n  FINNIFTY    2027-01-25 in 25d | roll 1% (prev 0%) | spread +182.9pts (+0.65%) | next-month OI thin (spread unreliable)\n  MIDCPNIFTY  2027-01-25 in 25d | roll 2% (prev 3%) | spread +58.1pts (+0.41%) | carry premium narrowed\n  HDFCBANK    2027-01-25 in 25d | roll 2% (prev 1%) | spread +4.8pts (+0.57%) | next-month OI thin (spread unreliable)\n  RELIANCE    2027-01-25 in 25d | roll 13% (prev 20%) | spread +7.1pts (+0.58%) | roll-in slowing\n\nDashboard: https://posu303-tech.github.io/nse-deriv-monitor/"
+}
